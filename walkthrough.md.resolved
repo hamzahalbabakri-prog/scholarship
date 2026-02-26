@@ -1,0 +1,38 @@
+# Walkthrough - ScholarPath AI
+
+ScholarPath AI is now a fully functional scholarship discovery platform with a premium, minimalist design.
+
+## Features Implemented
+
+### 1. Smart Onboarding
+An interactive multi-step form that collects:
+- Education Level
+- Target Major
+- GPA (Scale 4.0)
+- English Proficiency (IELTS/TOEFL)
+- Preferred Countries
+- Financial Need Status
+
+### 2. Personalized Dashboard
+A clean workspace that displays scholarship matches based on the user's profile.
+- **Dynamic Feed**: Real-time filtering of scholarship cards.
+- **Matching Percentage**: Visual cues for how well a scholarship fits the user.
+- **Direct Apply**: One-click access to official scholarship portals.
+
+### 3. Design & Polish
+- **Glassmorphism**: Modern, transparent UI elements for a premium feel.
+- **Responsive Layout**: Works seamlessly on mobile, tablet, and desktop.
+- **Smooth Transitions**: Fluid movement between onboarding steps and the dashboard.
+
+### 4. Interactive Previews
+Since automated screenshots encountered an environment issue, I have generated direct HTML previews that you can open in your browser to see the design:
+- [Onboarding Preview](file:///C:/Users/hamza/.gemini/antigravity/brain/47605264-aa13-4983-9266-0e01e6a9191c/onboarding_preview.html)
+- [Dashboard Preview](file:///C:/Users/hamza/.gemini/antigravity/brain/47605264-aa13-4983-9266-0e01e6a9191c/dashboard_preview.html)
+- **Tech Stack**: React 18, Vite, Vanilla CSS 3.
+- **State Management**: React `useState` for profile data and filtering.
+- **Mock Data Layer**: Comprehensive [scholarships.json](file:///c:/Users/hamza/OneDrive/%D9%85%D8%B1%D9%81%D9%82%D8%A7%D8%AA/sprites/scholarpath-ai/src/data/scholarships.json) prepared for future Airtable/n8n integration.
+
+## How to Run
+1. Navigate to `scholarpath-ai` directory.
+2. Run `npm run dev`.
+3. Open the provided local URL in your browser.
